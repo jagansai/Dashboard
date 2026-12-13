@@ -1,0 +1,125 @@
+QWidget {
+    font-family: "Segoe UI";
+    font-size: 10pt;
+    color: #263248;
+}
+
+QWidget#page, QDialog {
+    background: #f3f5f9;
+}
+
+QLabel#heading {
+    font-size: 22pt;
+    font-weight: bold;
+    color: #172554;
+}
+
+QLabel#muted {
+    color: #667085;
+}
+
+QLineEdit, QTextEdit, QTableWidget, QComboBox, QDateEdit, QTimeEdit {
+    background: white;
+    border: 1px solid #d5dbe5;
+    border-radius: 4px;
+    padding: 6px;
+}
+
+QDateEdit:disabled, QTimeEdit:disabled {
+    background: #e9edf5;
+    color: #667085;
+}
+
+QToolButton#timeUp, QToolButton#timeDown {
+    background: white;
+    color: #263248;
+    border: 1px solid #d5dbe5;
+    padding: 0;
+}
+
+QToolButton#timeUp:hover, QToolButton#timeDown:hover {
+    background: #dce8ff;
+}
+
+QToolButton#timeUp:disabled, QToolButton#timeDown:disabled {
+    background: #e9edf5;
+    color: #98a2b3;
+}
+
+QComboBox QAbstractItemView {
+    background: white;
+    color: #263248;
+    selection-background-color: #3157c8;
+    selection-color: white;
+}
+
+QCalendarWidget QWidget#qt_calendar_navigationbar {
+    background: #e9edf5;
+}
+
+QCalendarWidget QToolButton {
+    color: #172554;
+    background: transparent;
+    border: none;
+    padding: 2px;
+}
+
+QCalendarWidget QToolButton:hover {
+    background: #d5dff2;
+}
+
+QCalendarWidget QMenu, QCalendarWidget QSpinBox {
+    background: white;
+    color: #263248;
+}
+
+QCalendarWidget QAbstractItemView {
+    background: white;
+    color: #263248;
+    selection-background-color: #3157c8;
+    selection-color: white;
+    qproperty-mouseTracking: true;
+}
+
+QCalendarWidget QAbstractItemView::item:enabled:hover:!selected {
+    background: #dce8ff;
+}
+
+QTableWidget {
+    gridline-color: #edf0f5;
+    selection-background-color: #2445a6;
+    selection-color: white;
+}
+
+QTableWidget::item:selected {
+    background: #2445a6;
+    color: white;
+}
+
+QHeaderView::section {
+    background: #e9edf5;
+    border: none;
+    padding: 8px;
+    font-weight: bold;
+}
+
+QPushButton {
+    padding: 8px 14px;
+    border: 1px solid #d5dbe5;
+    border-radius: 4px;
+    background: white;
+}
+
+QPushButton:hover {
+    background: #e9edf5;
+}
+
+QPushButton#primary {
+    background: #3157c8;
+    color: white;
+    border: none;
+}
+
+QPushButton#primary:hover {
+    background: #2445a6;
+}
